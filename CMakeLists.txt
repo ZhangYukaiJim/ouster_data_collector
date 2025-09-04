@@ -183,5 +183,6 @@ install(
   DIRECTORY
     launch
     config
+    scripts
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
 )
